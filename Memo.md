@@ -1,0 +1,1 @@
+- [Creating libraries - Angular](https://angular.io/guide/creating-libraries)
