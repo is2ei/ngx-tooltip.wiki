@@ -1,2 +1,3 @@
 - [Creating libraries - Angular](https://angular.io/guide/creating-libraries)
 - [Storybook for Angular](https://storybook.js.org/docs/guides/guide-angular/)
+- [atomiks/tippyjs](https://github.com/atomiks/tippyjs/)
