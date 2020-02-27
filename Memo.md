@@ -1,4 +1,5 @@
 - [Creating libraries - Angular](https://angular.io/guide/creating-libraries)
 - [Storybook for Angular](https://storybook.js.org/docs/guides/guide-angular/)
-- [angular/components/material/tooltip](https://github.com/angular/components/tree/master/src/material/tooltip)
+- Angular Component
+   - [angular/components/material/tooltip](https://github.com/angular/components/tree/master/src/material/tooltip)
 - [atomiks/tippyjs](https://github.com/atomiks/tippyjs/)
