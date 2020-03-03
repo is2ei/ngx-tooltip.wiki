@@ -4,4 +4,5 @@
    - [angular/components/material/tooltip](https://github.com/angular/components/tree/master/src/material/tooltip)
    - [cloukit/tooltip](https://github.com/cloukit/tooltip)
    - [drozhzhin-n-e/ng2-tooltip-directive](https://github.com/drozhzhin-n-e/ng2-tooltip-directive)
+   - [farengeyt451/ngx-tippy-wrapper](https://github.com/farengeyt451/ngx-tippy-wrapper)
 - [atomiks/tippyjs](https://github.com/atomiks/tippyjs/)
