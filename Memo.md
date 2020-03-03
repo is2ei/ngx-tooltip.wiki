@@ -3,4 +3,5 @@
 - Angular Component
    - [angular/components/material/tooltip](https://github.com/angular/components/tree/master/src/material/tooltip)
    - [cloukit/tooltip](https://github.com/cloukit/tooltip)
+   - [drozhzhin-n-e/ng2-tooltip-directive](https://github.com/drozhzhin-n-e/ng2-tooltip-directive)
 - [atomiks/tippyjs](https://github.com/atomiks/tippyjs/)
